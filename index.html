@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ViceModStudio - GTA 5 Mod Creator Portfolio</title>
+    <link rel="icon" href="vicemod.png" type="image/png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="vicemod.png" alt="ViceModStudio Logo">
+                <span>ViceModStudio</span>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Recent Projects</a></li>
+                    <li><a href="#feedback">Feedback</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="order.html" class="btn-primary">Order Mod</a></li>
+                </ul>
+                <div class="burger-menu" onclick="toggleMenu()">
+                    <div class="line1"></div>
+                    <div class="line2"></div>
+                    <div class="line3"></div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Unleash the Ultimate GTA 5 Experience</h1>
+                    <p>ViceModStudio brings you custom, immersive, and feature-rich mods to transform your gameplay.</p>
+                    <a href="#projects" class="btn-primary">Explore Mods</a>
+                    <a href="order.html" class="btn-secondary">Request a Custom Mod</a>
+                </div>
+                <div class="hero-image">
+                    <img src="vicemod.png" alt="ViceModStudio Logo">
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section">
+            <div class="container">
+                <h2>About ViceModStudio</h2>
+                <p>Welcome to ViceModStudio, your premier destination for high-quality, innovative Grand Theft Auto V modifications. We are passionate developers dedicated to enhancing your GTA V experience with unique features, expansive storylines, and seamless integrations. Our goal is to push the boundaries of what's possible in Los Santos, providing players with fresh content and endless hours of entertainment.</p>
+                <p>From intricate management systems to captivating narrative expansions, we strive for excellence in every mod we create. Join our community and discover a new dimension of gameplay!</p>
+            </div>
+        </section>
+
+        <section id="projects" class="projects-section">
+            <div class="container">
+                <h2>Recent Projects</h2>
+
+                <div class="project-card fade-in">
+                    <div class="project-image">
+                        <img src="mod1.png" alt="Dealership Management Mod Screenshot">
+                    </div>
+                    <div class="project-details">
+                        <h3>Dealership Management Mod</h3>
+                        <a href="https://www.gta5-mods.com/scripts/dealership-management" target="_blank" class="mod-link"><i class="fas fa-external-link-alt"></i> View on GTA5-Mods</a>
+                        <h4>CREATE DEALERSHIPS AND SELL VEHICLES ANYWHERE!</h4>
+                        <p>The Dealership Management Mod for GTA V allows players to create and manage car dealerships anywhere directly in-game. With this mod, you can set up your own dealerships, add/remove vehicles, and sell cars to customers to earn money. This mod is designed for roleplay, realism, and enhanced gameplay experience.</p>
+
+                        <div class="accordion">
+                            <div class="accordion-item">
+                                <button class="accordion-header">Features <i class="fas fa-chevron-down"></i></button>
+                                <div class="accordion-content">
+                                    <ul>
+                                        <li>Dealership Creation System - Create and name custom dealerships.</li>
+                                        <li>Vehicle Management - Add, edit, and remove vehicles from your dealerships.</li>
+                                        <li>Sales System - Customers purchase vehicles.</li>
+                                        <li>Customer AI - Customers walk into dealerships, browse cars, and purchase vehicles.</li>
+                                        <li>Car Market - Added in v1.0, you can buy vehicles from Market. It will refresh everyday (12AM).</li>
+                                        <li>Beggar - Beggar will spawn in Car Market for more realism.</li>
+                                        <li>Notifications - Get alerts when vehicles are sold.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <button class="accordion-header">Requirements <i class="fas fa-chevron-down"></i></button>
+                                <div class="accordion-content">
+                                    <ul>
+                                        <li>ScriptHookV</li>
+                                        <li>ScriptHookVDotNet Nightly</li>
+                                        <li>NativeUI</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <button class="accordion-header">Installation <i class="fas fa-chevron-down"></i></button>
+                                <div class="accordion-content">
+                                    <ol>
+                                        <li>Download and extract the Dealership Management Mod files.</li>
+                                        <li>Copy the "scripts" folder and paste in main game directory.</li>
+                                        <li>Make sure you have the required dependencies installed.</li>
+                                        <li>Launch GTA V and press the assigned key to open the Dealership Menu.</li>
+                                    </ol>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <button class="accordion-header">Controls <i class="fas fa-chevron-down"></i></button>
+                                <div class="accordion-content">
+                                    <ul>
+                                        <li>Open Dealership Menu: F6</li>
+                                        <li>Navigate Menus: Arrow Keys</li>
+                                        <li>Confirm: Enter</li>
+                                        <li>Back: Backspace</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <button class="accordion-header">How to Use <i class="fas fa-chevron-down"></i></button>
+                                <div class="accordion-content">
+                                    <ol>
+                                        <li>Open the dealership menu in-game.</li>
+                                        <li>Create a new dealership and assign it a name.</li>
+                                        <li>Add Entrance of your Dealership from where customers will come to buy cars.</li>
+                                        <li>Add Slots and Park your Cars in slots and Enter Price of Vehicle.</li>
+                                        <li>Customers will automatically visit, browse, and purchase cars.</li>
+                                    </ol>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <button class="accordion-header">Future Updates <i class="fas fa-chevron-down"></i></button>
+                                <div class="accordion-content">
+                                    <ul>
+                                        <li>Advanced AI for customers (better pathfinding).</li>
+                                        <li>Employee hiring system.</li>
+                                        <li>Thieves.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <button class="accordion-header">Updates Log <i class="fas fa-chevron-down"></i></button>
+                                <div class="accordion-content">
+                                    <p><strong>v1.5:</strong></p>
+                                    <ul>
+                                        <li>Bug Fixed - Car suggestion and sell price is less than the price at which we buy the car (FIXED)</li>
+                                        <li>Beggar - Beggar is added in Car Market for More Realism</li>
+                                    </ul>
+                                    <p><strong>v1.0:</strong></p>
+                                    <ul>
+                                        <li>Bugs Fixed - If you go far from your cars for a long time they will disappear (FIXED)</li>
+                                        <li>Car Market - Car Market is Added, you can buy vehicles from Market. It will refresh everyday (12AM)</li>
+                                    </ul>
+                                    <p><strong>Beta Version:</strong></p>
+                                    <ul>
+                                        <li>Dealership Creation System - Create and name custom dealerships.</li>
+                                        <li>Vehicle Management - Add, edit, and remove vehicles from your dealerships.</li>
+                                        <li>Sales System - Customers purchase vehicles.</li>
+                                        <li>Customer AI - Customers walk into dealerships, browse cars, and purchase vehicles.</li>
+                                        <li>Notifications - Get alerts when vehicles are sold.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card fade-in">
+                    <div class="project-image">
+                        <img src="mod2.png" alt="Franklin and Tracey Story Mod Screenshot">
+                    </div>
+                    <div class="project-details">
+                        <h3>Franklin and Tracey Story Mod</h3>
+                        <a href="https://www.gta5-mods.com/scripts/franklin-and-tracey-story-mod" target="_blank" class="mod-link"><i class="fas fa-external-link-alt"></i> View on GTA5-Mods</a>
+                        <p>This mod introduces a full RPG-style relationship storyline to GTA V. It is not just a simple companion mod, it is a full narrative where you must build trust, go on dates, and fight for your love against the entire De Santa family!</p>
+
+                        <div class="accordion">
+                            <div class="accordion-item">
+                                <button class="accordion-header">About the Mod <i class="fas fa-chevron-down"></i></button>
+                                <div class="accordion-content">
+                                    <p>In this mod, Franklin rescues Tracey from a car breakdown, sparking a secret romance. As you go on dates and build your relationship stats (Trust, Fun, Love), the De Santa family (Jimmy, Amanda, and Michael) will find out and try to stop you. You must progress through the story, defeat them in custom Boss Fights, and prove your loyalty to Tracey.</p>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <button class="accordion-header">Features & Working <i class="fas fa-chevron-down"></i></button>
+                                <div class="accordion-content">
+                                    <ul>
+                                        <li>Relationship Stats System: Track your progress with Trust, Fun, and Love percentages.</li>
+                                        <li>Dating Activities:
+                                            <ul>
+                                                <li>Beach: Go for a walk, ride the Ferris Wheel, Rollercoaster, or Jet Ski.</li>
+                                                <li>Cinema: Watch movies together.</li>
+                                                <li>Long Drive: Take romantic drives across Los Santos.</li>
+                                            </ul>
+                                        </li>
+                                        <li>Stealth "Booty Call" Missions: Sneak into Michaels house late at night. Avoid making noise or Michael will wake up and chase you out!</li>
+                                        <li>Full Story Campaign:
+                                            <ul>
+                                                <li>Intro: Rescue Tracey and unlock her contact.</li>
+                                                <li>30 Relation (Jimmy): Jimmy kidnaps Tracey. Chase him, breach his security, and defeat him in a boss battle.</li>
+                                                <li>60 Relation (Amanda): Amanda sets an ambush at Murrieta Heights. Survive the shootout to save Tracey.</li>
+                                                <li>90 Relation (Michael): The final showdown. A high-speed car chase and a difficult shootout against Michael De Santa.</li>
+                                            </ul>
+                                        </li>
+                                        <li>Supported Languages: Mod includes dialogue in English, Urdu/Hindi, Punjabi, and Italian (Change in Settings). Comment the Language that you want to be added, the most demanding language will be added in Next Update.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <button class="accordion-header">How to Play <i class="fas fa-chevron-down"></i></button>
+                                <div class="accordion-content">
+                                    <ul>
+                                        <li>Play as Franklin. (The mod only works for him).</li>
+                                        <li>Start the Story: Look for the "Someone Needs Help" blip on the map to meet Tracey.</li>
+                                        <li>Open Menu: Press H (Default) to open the Tracey Menu.</li>
+                                        <li>Note: The menu unlocks fully after the first mission.</li>
+                                    </ul>
+                                    <p><strong>Keyboard Controls:</strong></p>
+                                    <ul>
+                                        <li>H: Open Menu</li>
+                                        <li>Y: Accept Invite / Confirm</li>
+                                        <li>N: Reject Invite / Cancel</li>
+                                    </ul>
+                                    <p><strong>Controller Controls:</strong></p>
+                                    <ul>
+                                        <li>Left: Open Menu</li>
+                                        <li>Right: Accept Invite / Confirm</li>
+                                        <li>Left: Reject Invite / Cancel</li>
+                                    </ul>
+                                    <p>Progress: Keep your relationship stats up to trigger the next story mission!</p>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <button class="accordion-header">Installation Guide <i class="fas fa-chevron-down"></i></button>
+                                <div class="accordion-content">
+                                    <p><strong>Requirements:</strong></p>
+                                    <ul>
+                                        <li>ScriptHookV</li>
+                                        <li>ScriptHookVDotNet</li>
+                                        <li>NativeUI (Essential for the menu to work)</li>
+                                    </ul>
+                                    <p><strong>Installation Steps:</strong></p>
+                                    <ol>
+                                        <li>Extract the download file with Winrar.</li>
+                                        <li>Copy and Paste the scripts folder into GTA5 main game directory.</li>
+                                        <li>Launch game and find "Someone needs help" yellow Blip in map.</li>
+                                    </ol>
+                                    <p>(Optional) The mod includes a .ini file, which you can edit to change the Hotkey or Language.</p>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <button class="accordion-header">Bugs Reporting <i class="fas fa-chevron-down"></i></button>
+                                <div class="accordion-content">
+                                    <p>Report Bugs: If you find a bug or the script crashes, please leave a comment below.</p>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <button class="accordion-header">Future Updates <i class="fas fa-chevron-down"></i></button>
+                                <div class="accordion-content">
+                                    <ul>
+                                        <li>Marriage Ceremony.</li>
+                                        <li>More date locations.</li>
+                                        <li>New random events.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <button class="accordion-header">Updates Log <i class="fas fa-chevron-down"></i></button>
+                                <div class="accordion-content">
+                                    <p><strong>v1.5:</strong></p>
+                                    <ul>
+                                        <li>Controller Support Added</li>
+                                        <li>New Languages Added (Russian, Portuguese, Tamil, Spanish, Polish, Persian, Arabic)</li>
+                                        <li>New Activity Added (Room Hangout)</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="feedback" class="feedback-section" style="display: none;">
+            <div class="container">
+                <h2>What Our Users Say</h2>
+                <div class="feedback-grid">
+                    <div class="feedback-card fade-in">
+                        <p>"The Dealership Management Mod is a game-changer for roleplay. So much depth and fun!"</p>
+                        <h4>- GTAFanatics</h4>
+                    </div>
+                    <div class="feedback-card fade-in">
+                        <p>"Franklin and Tracey story mod is brilliant! Feels like official DLC with its narrative."</p>
+                        <h4>- ModLover_99</h4>
+                    </div>
+                    <div class="feedback-card fade-in">
+                        <p>"Amazing quality and attention to detail in all ViceModStudio projects. Highly recommend!"</p>
+                        <h4>- VirtualDriver</h4>
+                    </div>
+                    <div class="feedback-card fade-in">
+                        <p>"The animations are smooth, and the customer AI is surprisingly good. Great work!"</p>
+                        <h4>- SanAndreasGamer</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="vicemod.png" alt="ViceModStudio Logo">
+                    <span>ViceModStudio</span>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#feedback">Feedback</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="order.html">Order Mod</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h3>Follow Us</h3>
+                    <a href="#" id="gmail-toggle" aria-label="Gmail"><i class="fas fa-envelope"></i></a>
+                    <a href="https://www.instagram.com/vicemodstudio/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <div id="gmail-address" class="gmail-address">
+                        <span id="gmail-text">vicemodstudio123@gmail.com</span>
+                        <i class="fas fa-copy copy-icon"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 ViceModStudio. All rights reserved. GTA V is a registered trademark of Rockstar Games, Inc.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Custom Mod - ViceModStudio</title>
+    <link rel="icon" href="vicemod.png" type="image/png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="vicemod.png" alt="ViceModStudio Logo">
+                <span>ViceModStudio</span>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html#about">About</a></li>
+                    <li><a href="index.html#projects">Recent Projects</a></li>
+                    <li><a href="index.html#feedback">Feedback</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="order.html" class="btn-primary">Order Mod</a></li>
+                </ul>
+                <div class="burger-menu" onclick="toggleMenu()">
+                    <div class="line1"></div>
+                    <div class="line2"></div>
+                    <div class="line3"></div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main class="form-section">
+        <div class="form-container">
+            <h2 id="form-title">Order a Custom Mod</h2>
+            <div id="form-content"> <!-- Wrapper for the form elements -->
+                <form id="orderForm" action="#" method="POST">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="contact-preference">Your Preferred Contact</label>
+                        <div class="contact-options">
+                            <select id="contact-preference-select" name="contact_preference_type">
+                                <option value="Instagram">Instagram</option>
+                                <option value="Whatsapp">WhatsApp</option>
+                                <option value="Discord">Discord</option>
+                                <option value="Other">Other</option>
+                            </select>
+                            <input type="text" id="contact-preference-value" name="contact_preference_value" placeholder="Your @username, number, or ID" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="num-mods">Quantity of Mods</label>
+                        <input type="number" id="num-mods" name="num_mods" min="1" value="1" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="mod-name">Name of Mods (e.g., "Custom Car Pack", "Heist Script")</label>
+                        <input type="text" id="mod-name" name="mod_name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="description">Detailed Mod Idea / Requirements</label>
+                        <textarea id="description" name="description" placeholder="Describe your mod idea in detail, including desired features, mechanics, and any specific requests." required></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="other-instructions">Other Instructions (Optional)</label>
+                        <textarea id="other-instructions" name="other_instructions" placeholder="e.g., Approximate Budget: $200-500, Desired Completion Time: 2 weeks, Specific Assets to use, Reference Mods"></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary">Submit Order Request</button>
+                </form>
+            </div>
+
+            <!-- Confirmation message is now directly in HTML, hidden by CSS -->
+            <div class="confirmation-message">
+                <div class="loading-spinner"></div>
+                <div class="animated-tick"></div> <!-- Animated tick element -->
+                <h2 id="confirmation-title"></h2>
+                <p id="confirmation-text"></p>
+                <a href="index.html" class="btn-primary">Back to Home</a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="vicemod.png" alt="ViceModStudio Logo">
+                    <span>ViceModStudio</span>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html#about">About</a></li>
+                        <li><a href="index.html#projects">Projects</a></li>
+                        <li><a href="index.html#feedback">Feedback</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="order.html">Order Mod</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h3>Follow Us</h3>
+                    <a href="#" id="gmail-toggle" aria-label="Gmail"><i class="fas fa-envelope"></i></a>
+                    <a href="https://www.instagram.com/vicemodstudio/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <div id="gmail-address" class="gmail-address">
+                        <span id="gmail-text">vicemodstudio123@gmail.com</span>
+                        <i class="fas fa-copy copy-icon"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 ViceModStudio. All rights reserved. GTA V is a registered trademark of Rockstar Games, Inc.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
